@@ -1,8 +1,8 @@
 Welcome to the scribe wiki!
 
-[Performance / Benchmarks](benchmarks)
-[Getting Started](getting-started)
-[Advanced Topics](advanced)
+* [Performance / Benchmarks](benchmarks)
+* [Getting Started](getting-started)
+* [Advanced Topics](advanced)
 
 ### Modules
 Optional modules
