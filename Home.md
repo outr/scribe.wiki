@@ -5,7 +5,6 @@ Welcome to the scribe wiki!
 * [Library Dependencies](library-dependencies)
 * [Getting Started](getting-started)
 * [Advanced Topics](advanced)
-* [Release Notes](release-notes)
 
 ## Optional Modules
 * [SLF4J integration](slf4j)
