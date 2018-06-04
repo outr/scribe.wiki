@@ -1,6 +1,6 @@
 ### Performance Comparison
 
-*UPDATED*: As of 2.3.3, [Scribe is roughly three times faster than Log4J 2 (2.11.0)](https://jmh.morethan.io/?gist=https://gist.githubusercontent.com/darkfrog26/2adabe432f47aa97c7188bc62422fc45/raw/e1d14f1e65fefe22ea646408569a5462d7f924bd/benchmark.json)
+*UPDATED*: As of 2.3.3, [Scribe is roughly three times faster than Log4J 2 (2.11.0)](http://jmh.morethan.io/?gist=https://gist.githubusercontent.com/darkfrog26/2adabe432f47aa97c7188bc62422fc45/raw/e1d14f1e65fefe22ea646408569a5462d7f924bd/benchmark.json)
 
 Scribe is now the fastest logging framework in existence. Here is a chart comparing Log4J 2, Scala Logging, and Scribe:
 
