@@ -1,5 +1,5 @@
 # Asynchronous Tracing
-## _Since 2.5.0_
+_Since 2.5.0_
 
 Asynchronous tracing is a solution for one of the most frustrating logging issues in modern JVM languages. When you are dealing with concurrency (ex. `Future`s within `Future`s) the jump from one thread to another loses contextualization of the stack trace when an exception is thrown. This often results in an exception that you have no idea the origination of.
 
