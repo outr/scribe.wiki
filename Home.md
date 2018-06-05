@@ -4,7 +4,9 @@ Welcome to the scribe wiki!
 * [Performance / Benchmarks](benchmarks)
 * [Library Dependencies](library-dependencies)
 * [Getting Started](getting-started)
-* [Advanced Topics](advanced)
+
+## Advanced Topics
+* [Asycnhronous Tracing](asynchronous-tracing)
 
 ## Optional Modules
 * [SLF4J integration](slf4j)
