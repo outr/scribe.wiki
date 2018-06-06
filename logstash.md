@@ -5,7 +5,7 @@ If you add the `scribe-logstash` dependency to your project you can configure Sc
 This will only work on the JVM variant.
 
 ```
-libraryDependencies += "com.outr" %% "scribe-logstash" % "2.4.0"
+libraryDependencies += "com.outr" %% "scribe-logstash" % "2.5.0"
 ```
 
 Using Logstash is as simple as instantiating a `LogstashWriter` and adding a handler for it:
