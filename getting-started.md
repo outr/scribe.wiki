@@ -138,7 +138,7 @@ This will update the logger being used for this class going forward.
 To change the default global log level, use:
 
 ```scala
-scribe.Logger.root.clearHandler().clearModifiers().withHandler(minimumLevel = Some(Level.Error)).replace()
+scribe.Logger.root.clearHandlers().clearModifiers().withHandler(minimumLevel = Some(Level.Error)).replace()
 ```
 
 You can configure the output (how the log will look like) when adding a `LogHandler`. The `Formatter` companion currently has two pre-defined scenarios (simple and default). Building your own Formatter instance is easy and efficient with the formatter interpolator:
