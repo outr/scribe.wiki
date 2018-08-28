@@ -5,13 +5,14 @@
 
 Scribe is now the fastest logging framework in existence. Here is a chart comparing Log4J 2, Scala Logging, and Scribe:
 
-![All Frameworks Graph](https://raw.githubusercontent.com/outr/scribe/master/work/images/2018.01.31.benchmark-all.png)
+![All Frameworks Graph](https://raw.githubusercontent.com/outr/scribe/master/work/images/2018.08.28.benchmark-all.png)
 
-That's right. Scribe averages nearly 1.2 million logged records per second single-threaded. Log4J on the other hand
-maxes out at roughly 652k per second.
+Scribe synchronously averages over 2.1 million logged records per second single-threaded. Log4J, on the other hand, maxes out at roughly 587 thousand per second.
 
 In addition, to see the graph over time:
 
-![All Frameworks Chart](https://raw.githubusercontent.com/outr/scribe/master/work/images/2018.01.31.benchmark-all-lines.png)
+![All Frameworks Chart](https://raw.githubusercontent.com/outr/scribe/master/work/images/2018.08.28.benchmark-all-lines.png)
 
 For more information [check out the blog post](http://www.matthicks.com/2018/02/scribe-2-fastest-jvm-logger-in-world.html)
+
+Charts generated [using nilskp's jmh-charts](https://nilskp.github.io/jmh-charts/)
