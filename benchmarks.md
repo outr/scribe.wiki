@@ -13,6 +13,19 @@ In addition, to see the graph over time:
 
 ![All Frameworks Chart](https://raw.githubusercontent.com/outr/scribe/master/work/images/2018.08.28.benchmark-all-lines.png)
 
-For more information [check out the blog post](http://www.matthicks.com/2018/02/scribe-2-fastest-jvm-logger-in-world.html)
+## Scribe vs Scribe Async
+![Scribe vs Scribe Async](https://raw.githubusercontent.com/outr/scribe/master/work/images/2018.08.28.benchmark-async.png)
+
+## Log4J vs Scribe
+![Log4J vs Scribe](https://raw.githubusercontent.com/outr/scribe/master/work/images/2018.08.28.benchmark-log4j.png)
+
+## Log4J Trace vs Scribe
+To clarify what we mean by "trace", this includes trace details for the class, method, and line numbers in each log record.
+![Log4J Trace vs Scribe](https://raw.githubusercontent.com/outr/scribe/master/work/images/2018.08.28.benchmark-log4j-trace.png)
+
+## ScalaLogging vs Scribe
+![ScalaLogging vs Scribe](https://raw.githubusercontent.com/outr/scribe/master/work/images/2018.08.28.benchmark-scala-logging.png)
+
+For more information [check out the original blog post](http://www.matthicks.com/2018/02/scribe-2-fastest-jvm-logger-in-world.html)
 
 Charts generated [using nilskp's jmh-charts](https://nilskp.github.io/jmh-charts/)
