@@ -50,7 +50,7 @@ import scribe._
 
 class MyClass {
   val myString = "Nothing Special About Me"
-  myString.logger.withHandler(writer = FileWriter.daily()).replace()
+  myString.logger.withHandler(writer = FileWriter().path(LogPath.daily())).replace()
   myString.logger.info("Logging on a String!")
   
   "Another String".logger.info("Written to a file...")
@@ -104,7 +104,7 @@ By default, all loggers have a direct parent of `Logger.root`. It is this logger
 The following will add a new `LogHandler` to the specified `logger` to append to a daily file.
 
 ```scala
-Logger(loggerName).withHandler(writer = FileWriter.daily()).replace()
+Logger(loggerName).withHandler(writer = FileWriter().path(LogPath.daily())).replace()
 ```
 
 All future references to `loggerName` will include the new handler.
