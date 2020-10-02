@@ -1,5 +1,7 @@
 ### Performance Comparison
 
+*UPDATE*: For the benchmark visualization for the latest data (10/01/2020): https://jmh.morethan.io/?source=https://raw.githubusercontent.com/outr/scribe/master/work/benchmark/2020.10.01.benchmarks.json
+
 *UPDATED*: 2.6.0 Release (2018.08.27), [Scribe is just shy of four times faster than Log4J 2 (2.11.1)](http://jmh.morethan.io/?gist=https://gist.githubusercontent.com/darkfrog26/86a625b3a9a5e91e5228334b5e422bc6/raw/7727cc81a16fd3396a5a893f6be3ada0e119eece/scribe-2018.08.27.benchmarks.json)
 *UPDATED*: As of 2.3.3, [Scribe is roughly three times faster than Log4J 2 (2.11.0)](http://jmh.morethan.io/?gist=https://gist.githubusercontent.com/darkfrog26/2adabe432f47aa97c7188bc62422fc45/raw/e1d14f1e65fefe22ea646408569a5462d7f924bd/benchmark.json)
 
