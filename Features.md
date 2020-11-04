@@ -11,7 +11,7 @@
 - MDC support to log additional information with each log output
 - MDC compliance with SLF4J
 - Zero-cost tracing (include class, method, and line number) generated at compile-time
-- Zero-import logging: `scribe.info("No imports necessary")
+- Zero-import logging: `scribe.info("No imports necessary")`
 - Scala.js and ScalaNative support
 - Scala 2.11, 2.12, 2.13, and Dotty support
 - Migration library to support importing existing configuration files for other logging systems
