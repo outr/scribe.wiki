@@ -10,6 +10,11 @@
 - Pure Scala SLF4J implementation
 - MDC support to log additional information with each log output
 - MDC compliance with SLF4J
+- MDC.global to support global values assigned to all logging
+- Simple and convenient formatter creation via interpolation:
+```scala
+formatter"$dateFull ${string("[")}$levelColoredPaddedRight${string("]")} ${green(position)} - ${gray(message)}$mdc"
+```
 - Zero-cost tracing (include class, method, and line number) generated at compile-time
 - Zero-import logging: `scribe.info("No imports necessary")`
 - Scala.js and ScalaNative support
