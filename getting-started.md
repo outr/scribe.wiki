@@ -3,8 +3,8 @@
 Scribe is published to Sonatype OSS and Maven Central and supports JVM and Scala.js with 2.11 and 2.12 and Scala Native with 2.11:
 
 ```
-libraryDependencies += "com.outr" %% "scribe" % "2.7.3"   // Scala
-libraryDependencies += "com.outr" %%% "scribe" % "2.7.3"  // Scala.js / Scala Native / Cross-project
+libraryDependencies += "com.outr" %% "scribe" % "3.0.2"   // Scala
+libraryDependencies += "com.outr" %%% "scribe" % "3.0.2"  // Scala.js / Scala Native / Cross-project
 ```
 
 ## Using Scribe ##
