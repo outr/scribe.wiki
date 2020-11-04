@@ -5,7 +5,7 @@ If you add the `scribe-slack` dependency to your project you can configure Scrib
 Again, this will only work on the JVM variant.
 
 ```
-libraryDependencies += "com.outr" %% "scribe-slack" % "2.7.3"
+libraryDependencies += "com.outr" %% "scribe-slack" % "3.0.2"
 ```
 
 The easiest way to configure this is to use the convenience method `configure`:
