@@ -17,3 +17,4 @@
 - Migration library to support importing existing configuration files for other logging systems
 - Slack logging module
 - Logstash logging module
+- Simple timing functionality with elapsed: `scribe.elapsed { ... logging statements include MDC values for elapsed time ... }`
