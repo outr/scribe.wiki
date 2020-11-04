@@ -138,7 +138,11 @@ This will update the logger being used for this class going forward.
 To change the default global log level, use:
 
 ```scala
-scribe.Logger.root.clearHandlers().clearModifiers().withHandler(minimumLevel = Some(Level.Error)).replace()
+scribe.Logger.root
+  .clearHandlers()
+  .clearModifiers()
+  .withHandler(minimumLevel = Some(Level.Error))
+  .replace()
 ```
 
 You can configure the output (how the log will look like) when adding a `LogHandler`. The `Formatter` companion currently has two pre-defined scenarios (simple and default). Building your own Formatter instance is easy and efficient with the formatter interpolator:
@@ -147,7 +151,10 @@ You can configure the output (how the log will look like) when adding a `LogHand
 import scribe.format._
 
 val myFormatter: Formatter = formatter"[$threadName] $positionAbbreviated - $message$newLine"
-Logger.root.clearHandlers().withHandler(formatter = myFormatter).replace()
+Logger.root
+  .clearHandlers()
+  .withHandler(formatter = myFormatter)
+  .replace()
 ```
 
 This builds an efficient formatter at compile-time with the blocks you specify. This is both clean and readable. Finally, this fully extensible as additional custom blocks can be defined by simply implementing the `FormatBlock` interface.
