@@ -97,7 +97,7 @@ All loggers can be configured to define a parent logger that subscribes to all l
 
 ### The Root Logger ###
 
-By default, all loggers have a direct parent of `Logger.root`. It is this logger that has the default console writer.
+By default, all loggers refer to their parent via dot-separation ("com.example.SomeClass" will have a parent of "com.example") to the top-level, and the top-level logger will have a parent as `Logger.root`. It is the root logger that has the default console writer.
 
 ### Logging to a File ###
 
@@ -115,7 +115,7 @@ A `Logger` is actually just a case class with some additional functionality adde
 
 * `parentId: Option[Long]`: The parent logger that will receive all logging events this logger receives. Defaults to `Some(Logger.rootId)`. During configuration this can be disconnected with `logger.orphan()` or set to have a different parent name with `logger.withParent(logger | name | id)`.
 
-* `modifiers: List[LogModifier]`: A `LogModifier` has a priority (to determine the order in which they will be invoked) and take a `LogRecord` and return an `Option[LogRecord]`. This gives the modifier the ability change the record (for example, to boost the value or modify the message), or even to filter out records altogether by returning `None`. There are many pre-defined `LogModifier` helper classes, but it's trivial to define your own as needed.
+* `modifiers: List[LogModifier]`: A `LogModifier` has a priority (to determine the order in which they will be invoked) and take a `LogRecord` and return an `Option[LogRecord]`. This gives the modifier the ability to change the record (for example, to boost the value or modify the message), or even to filter out records altogether by returning `None`. There are many pre-defined `LogModifier` helper classes, but it's trivial to define your own as needed.
 
 * `handlers: List[LogHandler]`: A `LogHandler` receives `LogRecord`s after they have been processed sequentially by `modifiers` and if the result of the `modifiers` is non empty, will be passed along to each `LogHandler`. The primary use-case of `LogHandler` is to output the records (to the console, a file, etc.), but it is a flexible and simple interface that can be extended to fulfill any need.
 
