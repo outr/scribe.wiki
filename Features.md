@@ -13,7 +13,7 @@
 - MDC.global to support global values assigned to all logging
 - Simple and convenient formatter creation via interpolation:
 ```scala
-formatter"$dateFull ${string("[")}$levelColoredPaddedRight${string("]")} ${green(position)} - ${gray(message)}$mdc"
+formatter"$date [$threadNameAbbreviated] $level $position - $message$mdc"
 ```
 - Zero-cost tracing (include class, method, and line number) generated at compile-time
 - Zero-import logging: `scribe.info("No imports necessary")`
