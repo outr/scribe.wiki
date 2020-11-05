@@ -1,6 +1,7 @@
 Welcome to the scribe wiki!
 
 ## Documentation
+* [Features](https://github.com/outr/scribe/wiki/Features)
 * [Performance / Benchmarks](https://github.com/outr/scribe/wiki/benchmarks)
 * [Library Dependencies](https://github.com/outr/scribe/wiki/library-dependencies)
 * [Getting Started](https://github.com/outr/scribe/wiki/getting-started)
