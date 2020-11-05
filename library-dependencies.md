@@ -4,6 +4,7 @@ No matter how simple or straight-forward a library might be, its dependencies ca
 
 ### scribe-core
 * [perfolation](https://github.com/outr/perfolation) - Performance optimized, compile-time interpolation along with support for faster and type-safe formatting of dates, times, and numeric values
+* [sourcecode](https://github.com/lihaoyi/sourcecode) - In order to consistently and accurately get access to trace information at compile-time, we've added integration with sourcecode.
 
 ### scribe-slf4j
 * [slf4j-api](https://www.slf4j.org/)
