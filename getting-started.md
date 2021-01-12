@@ -5,8 +5,13 @@
 Scribe is published to Sonatype OSS and Maven Central and supports JVM and Scala.js with 2.11 and 2.12 and Scala Native with 2.11:
 
 ```
-libraryDependencies += "com.outr" %% "scribe" % "3.0.2"   // Scala
-libraryDependencies += "com.outr" %%% "scribe" % "3.0.2"  // Scala.js / Scala Native / Cross-project
+libraryDependencies += "com.outr" %% "scribe" % "3.2.0"   // Scala
+libraryDependencies += "com.outr" %%% "scribe" % "3.2.0"  // Scala.js / Scala Native / Cross-project
+```
+
+Add the following if you want file logging support (JVM and Native):
+```
+libraryDependencies += "com.outr" %% "scribe-file" % "3.2.0"
 ```
 
 ## Using Scribe ##
@@ -49,10 +54,11 @@ Though at first glance this might not seem useful, you can configure logging on 
 
 ```scala
 import scribe._
+import scribe.file._
 
 class MyClass {
   val myString = "Nothing Special About Me"
-  myString.logger.withHandler(writer = FileWriter().path(LogPath.daily())).replace()
+  myString.logger.withHandler(writer = FileWriter("logs" / ("app-" % year % "-" % month % "-" % day % ".log")).replace()
   myString.logger.info("Logging on a String!")
   
   "Another String".logger.info("Written to a file...")
@@ -106,7 +112,7 @@ By default, all loggers refer to their parent via dot-separation ("com.example.S
 The following will add a new `LogHandler` to the specified `logger` to append to a daily file.
 
 ```scala
-Logger(loggerName).withHandler(writer = FileWriter().path(LogPath.daily())).replace()
+Logger(loggerName).withHandler(writer = FileWriter("logs" / ("app-" % year % "-" % month % "-" % day % ".log"))).replace()
 ```
 
 All future references to `loggerName` will include the new handler.
