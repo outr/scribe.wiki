@@ -2,9 +2,16 @@
 - Fastest logging library for the JVM (see: https://github.com/outr/scribe/wiki/benchmarks)
 - Beautiful, rich output to consoles that support it:
 ![Rich, Colored logging](https://github.com/outr/scribe/blob/master/work/images/color-logs.png)
-- Platform-specific colored output for ANSI, ASCII, and even browser-based rich output
+- Platform-specific colored output for ANSI, ASCII, HTML, JSON, and even browser-based rich output
 - Programmatic configuration to integrate easily with existing config files
 - Hot-change capabilities to modify how logging works in real-time
+```scala
+Logger("myLogger")                                  // Look-up or create the named logger
+  .orphan()                                         // This keeps the logger from propagating any records up the hierarchy
+  .clearHandlers()                                  // Clears any existing handlers on this logger
+  .withHandler(minimumLevel = Some(Level.Error))    // Adds a new handler to this logger
+  .replace()                                        // Replaces by id and name this logger globally allowing programmatic hot-change
+```
 - Asynchronous logger to provide nearly zero-impact logging
 - Lazily evaluated log messages that are only evaluated if written to output
 - Pure Scala SLF4J implementation
