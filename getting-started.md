@@ -5,13 +5,13 @@
 Scribe is published to Sonatype OSS and Maven Central and supports JVM and Scala.js with 2.11, 2.12, 2.13, and Dotty and Scala Native with 2.11:
 
 ```
-libraryDependencies += "com.outr" %% "scribe" % "3.2.0"   // Scala
-libraryDependencies += "com.outr" %%% "scribe" % "3.2.0"  // Scala.js / Scala Native / Cross-project
+libraryDependencies += "com.outr" %% "scribe" % "3.6.6"   // Scala
+libraryDependencies += "com.outr" %%% "scribe" % "3.6.6"  // Scala.js / Scala Native / Cross-project
 ```
 
 Add the following if you want file logging support (JVM and Native):
 ```
-libraryDependencies += "com.outr" %% "scribe-file" % "3.2.0"
+libraryDependencies += "com.outr" %% "scribe-file" % "3.6.6"
 ```
 
 ## Using Scribe ##
