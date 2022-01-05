@@ -2,6 +2,25 @@
 - Fastest logging library for the JVM (see: https://github.com/outr/scribe/wiki/benchmarks)
 - Beautiful, rich output to consoles that support it:
 ![Rich, Colored logging](https://github.com/outr/scribe/blob/master/work/images/color-logs.png)
+- Rich output in the content of the message with DSL:
+```scala
+import scribe.output._
+
+scribe.info(out(
+  "Custom colors ",
+  blue("are supported "),
+  bgRed("with backgrounds "),
+  bgCyan(
+    "even ",
+    green("layered "),
+    red(
+      "styles ",
+      italic("are supported")
+    )
+  )
+))
+```
+![Result](https://github.com/outr/scribe/blob/master/work/images/output-colors.png)
 - Platform-specific colored output for ANSI, ASCII, HTML, JSON, and even browser-based rich output
 - Programmatic configuration to integrate easily with existing config files
 - Hot-change capabilities to modify how logging works in real-time
