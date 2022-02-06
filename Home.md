@@ -10,6 +10,7 @@ Welcome to the scribe wiki!
 * [SLF4J integration](https://github.com/outr/scribe/wiki/slf4j)
 * [Slack integration](https://github.com/outr/scribe/wiki/slack)
 * [Logstash integration](https://github.com/outr/scribe/wiki/logstash)
+* [Cats Effect integration](https://github.com/outr/scribe/wiki/Cats-Effect-Support)
 
 ## Community
 The best way to receive immediate feedback for any questions is via our [Gitter channel](https://gitter.im/outr/scribe)
