@@ -32,6 +32,13 @@ Logger("myLogger")                                  // Look-up or create the nam
   .replace()                                        // Replaces by id and name this logger globally allowing programmatic hot-change
 ```
 - Asynchronous logger to provide nearly zero-impact logging
+```scala
+Logger.root.clearHandlers().withHandler(handle = AsynchronousLogHandle(
+  maxBuffer = 5000,
+  overflow = Overflow.DropOld
+))
+scribe.info("Near zero performance impact!")
+```
 - Lazily evaluated log messages that are only evaluated if written to output
 - Pure Scala SLF4J implementation
 - MDC support to log additional information with each log output
