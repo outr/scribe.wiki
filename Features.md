@@ -48,6 +48,7 @@ scribe.info("Near zero performance impact!")
 ```scala
 MDC { implicit mdc =>
   mdc("key") = "value"
+  mdc("key2") = "value2"
   val f = Future {
     scribe.info("this will include the MDC key/value")
   }
