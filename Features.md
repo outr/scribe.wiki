@@ -37,6 +37,16 @@ Logger("myLogger")                                  // Look-up or create the nam
 - MDC support to log additional information with each log output
 - MDC compliance with SLF4J
 - MDC.global to support global values assigned to all logging
+- MDC Support for cross-thread usage:
+```scala
+MDC { implicit mdc =>
+  mdc("key") = "value"
+  val f = Future {
+    scribe.info("this will include the MDC key/value")
+  }
+  Await.result(f, Duration.Inf)
+}
+```
 - Simple and convenient formatter creation via interpolation:
 ```scala
 formatter"$date [$threadNameAbbreviated] $level $position - $message$mdc"
