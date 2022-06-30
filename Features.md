@@ -55,6 +55,7 @@ MDC { implicit mdc =>
   Await.result(f, Duration.Inf)
 }
 ```
+![MDC Output](https://github.com/outr/scribe/blob/master/work/images/mdc-output.png)
 - Simple and convenient formatter creation via interpolation:
 ```scala
 formatter"$date [$threadNameAbbreviated] $level $position - $message$mdc"
