@@ -7,10 +7,10 @@ Frequently Asked Questions and Quick Tips:
   ```scala
   scribe.Logger.system.installJUL()
   ```
-* How do I used Scribe with Cats Effect?
-  First, you need to make sure you've added the dependency `scribe-cats`.
+* How do I use the Scribe with Cats Effect?
+  First, you must ensure you've added the dependency `scribe-cats`.
 
-  Second, a simple import can give you simple access:
+  Second, a simple import can give you access:
   ```scala
   import scribe.cats.{io => logger}
   ```
